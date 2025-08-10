@@ -1,0 +1,5 @@
+package com.example.demo.springbootsample.service;
+
+public class CustomUserDetailService {
+
+}
